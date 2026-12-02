@@ -10,6 +10,26 @@
     "usesCustomOpenGraphImage": true
   },
   {
+    "description": "Homebrew tap repo for Rosé Pine",
+    "homepageUrl": "",
+    "name": "homebrew-tap",
+    "repositoryTopics": [],
+    "stargazerCount": 0,
+    "updatedAt": "2026-06-22T21:51:01Z",
+    "url": "https://github.com/rose-pine/homebrew-tap",
+    "usesCustomOpenGraphImage": false
+  },
+  {
+    "description": "Generate Rosé Pine themes",
+    "homepageUrl": "",
+    "name": "rose-pine-bloom",
+    "repositoryTopics": [],
+    "stargazerCount": 22,
+    "updatedAt": "2026-11-02T20:12:37Z",
+    "url": "https://github.com/rose-pine/rose-pine-bloom",
+    "usesCustomOpenGraphImage": false
+  },
+  {
     "description": "Wallpapers inspired by Rosé Pine",
     "homepageUrl": "",
     "name": "wallpapers",
@@ -113,16 +133,6 @@
     "stargazerCount": 1,
     "updatedAt": "2026-11-18T04:28:07Z",
     "url": "https://github.com/rose-pine/vis",
-    "usesCustomOpenGraphImage": false
-  },
-  {
-    "description": "Generate Rosé Pine themes",
-    "homepageUrl": "",
-    "name": "rose-pine-bloom",
-    "repositoryTopics": [],
-    "stargazerCount": 22,
-    "updatedAt": "2026-11-02T20:12:37Z",
-    "url": "https://github.com/rose-pine/rose-pine-bloom",
     "usesCustomOpenGraphImage": false
   },
   {
@@ -323,8 +333,8 @@
     "homepageUrl": "",
     "name": "ghostty",
     "repositoryTopics": [],
-    "stargazerCount": 67,
-    "updatedAt": "2026-11-25T17:19:53Z",
+    "stargazerCount": 68,
+    "updatedAt": "2026-12-02T09:17:48Z",
     "url": "https://github.com/rose-pine/ghostty",
     "usesCustomOpenGraphImage": true
   },
@@ -474,16 +484,6 @@
     "usesCustomOpenGraphImage": true
   },
   {
-    "description": "Homebrew tap repo for Rosé Pine",
-    "homepageUrl": "",
-    "name": "homebrew-tap",
-    "repositoryTopics": [],
-    "stargazerCount": 0,
-    "updatedAt": "2026-06-22T21:51:01Z",
-    "url": "https://github.com/rose-pine/homebrew-tap",
-    "usesCustomOpenGraphImage": false
-  },
-  {
     "description": "Soho vibes for Windows Terminal",
     "homepageUrl": "",
     "name": "windows-terminal",
@@ -573,8 +573,8 @@
       "vim-theme",
       "editor"
     ],
-    "stargazerCount": 3114,
-    "updatedAt": "2026-11-29T11:15:39Z",
+    "stargazerCount": 3115,
+    "updatedAt": "2026-12-02T09:04:15Z",
     "url": "https://github.com/rose-pine/neovim",
     "usesCustomOpenGraphImage": true
   },
