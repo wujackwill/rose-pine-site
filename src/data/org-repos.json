@@ -10,6 +10,16 @@
     "usesCustomOpenGraphImage": true
   },
   {
+    "description": "Soho vibes for hyprlock",
+    "homepageUrl": "",
+    "name": "hyprlock",
+    "repositoryTopics": [],
+    "stargazerCount": 0,
+    "updatedAt": "2026-12-03T16:00:40Z",
+    "url": "https://github.com/rose-pine/hyprlock",
+    "usesCustomOpenGraphImage": false
+  },
+  {
     "description": "Homebrew tap repo for Rosé Pine",
     "homepageUrl": "",
     "name": "homebrew-tap",
@@ -573,8 +583,8 @@
       "vim-theme",
       "editor"
     ],
-    "stargazerCount": 3115,
-    "updatedAt": "2026-12-02T09:04:15Z",
+    "stargazerCount": 3116,
+    "updatedAt": "2026-12-02T23:35:52Z",
     "url": "https://github.com/rose-pine/neovim",
     "usesCustomOpenGraphImage": true
   },
