@@ -10,6 +10,23 @@
     "usesCustomOpenGraphImage": true
   },
   {
+    "description": "Soho vibes for Konsole",
+    "homepageUrl": "",
+    "name": "konsole",
+    "repositoryTopics": [
+      "konsole",
+      "soho-vibes",
+      "theme",
+      "rose-pine",
+      "terminal",
+      "terminal-emulator"
+    ],
+    "stargazerCount": 20,
+    "updatedAt": "2026-11-06T12:49:25Z",
+    "url": "https://github.com/rose-pine/konsole",
+    "usesCustomOpenGraphImage": true
+  },
+  {
     "description": "Soho vibes for hyprlock",
     "homepageUrl": "",
     "name": "hyprlock",
@@ -583,8 +600,8 @@
       "vim-theme",
       "editor"
     ],
-    "stargazerCount": 3117,
-    "updatedAt": "2026-12-05T04:51:25Z",
+    "stargazerCount": 3118,
+    "updatedAt": "2026-12-05T19:29:57Z",
     "url": "https://github.com/rose-pine/neovim",
     "usesCustomOpenGraphImage": true
   },
@@ -730,8 +747,8 @@
     "homepageUrl": "",
     "name": "yazi",
     "repositoryTopics": [],
-    "stargazerCount": 22,
-    "updatedAt": "2026-11-11T21:17:54Z",
+    "stargazerCount": 23,
+    "updatedAt": "2026-12-05T16:01:26Z",
     "url": "https://github.com/rose-pine/yazi",
     "usesCustomOpenGraphImage": false
   },
@@ -1685,23 +1702,6 @@
     "updatedAt": "2026-07-17T11:57:59Z",
     "url": "https://github.com/rose-pine/kvantum",
     "usesCustomOpenGraphImage": false
-  },
-  {
-    "description": "Soho vibes for Konsole",
-    "homepageUrl": "",
-    "name": "konsole",
-    "repositoryTopics": [
-      "konsole",
-      "soho-vibes",
-      "theme",
-      "rose-pine",
-      "terminal",
-      "terminal-emulator"
-    ],
-    "stargazerCount": 20,
-    "updatedAt": "2026-11-06T12:49:25Z",
-    "url": "https://github.com/rose-pine/konsole",
-    "usesCustomOpenGraphImage": true
   },
   {
     "description": "Soho vibes for Kate",
