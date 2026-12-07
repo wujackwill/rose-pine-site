@@ -10,6 +10,23 @@
     "usesCustomOpenGraphImage": true
   },
   {
+    "description": "Soho vibes for kitty",
+    "homepageUrl": "",
+    "name": "kitty",
+    "repositoryTopics": [
+      "kitty",
+      "soho-vibes",
+      "theme",
+      "rose-pine",
+      "terminal",
+      "terminal-emulator"
+    ],
+    "stargazerCount": 128,
+    "updatedAt": "2026-11-29T02:24:17Z",
+    "url": "https://github.com/rose-pine/kitty",
+    "usesCustomOpenGraphImage": true
+  },
+  {
     "description": "Soho vibes for Konsole",
     "homepageUrl": "",
     "name": "konsole",
@@ -389,8 +406,8 @@
       "visual-studio-code",
       "editor"
     ],
-    "stargazerCount": 605,
-    "updatedAt": "2026-12-04T22:35:30Z",
+    "stargazerCount": 604,
+    "updatedAt": "2026-12-06T16:06:42Z",
     "url": "https://github.com/rose-pine/vscode",
     "usesCustomOpenGraphImage": true
   },
@@ -709,8 +726,8 @@
       "terminal-emulator",
       "theme"
     ],
-    "stargazerCount": 18,
-    "updatedAt": "2026-12-05T03:10:27Z",
+    "stargazerCount": 19,
+    "updatedAt": "2026-12-07T03:33:44Z",
     "url": "https://github.com/rose-pine/foot",
     "usesCustomOpenGraphImage": true
   },
@@ -1712,23 +1729,6 @@
     "updatedAt": "2026-03-03T12:09:14Z",
     "url": "https://github.com/rose-pine/kate",
     "usesCustomOpenGraphImage": false
-  },
-  {
-    "description": "Soho vibes for kitty",
-    "homepageUrl": "",
-    "name": "kitty",
-    "repositoryTopics": [
-      "kitty",
-      "soho-vibes",
-      "theme",
-      "rose-pine",
-      "terminal",
-      "terminal-emulator"
-    ],
-    "stargazerCount": 128,
-    "updatedAt": "2026-11-29T02:24:17Z",
-    "url": "https://github.com/rose-pine/kitty",
-    "usesCustomOpenGraphImage": true
   },
   {
     "description": "Soho vibes for JDownloader 2",
