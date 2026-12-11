@@ -10,6 +10,23 @@
     "usesCustomOpenGraphImage": true
   },
   {
+    "description": "Soho vibes for KiCad",
+    "homepageUrl": "",
+    "name": "kicad",
+    "repositoryTopics": [
+      "eda",
+      "kicad",
+      "pcb",
+      "rose-pine",
+      "soho-vibes",
+      "theme"
+    ],
+    "stargazerCount": 0,
+    "updatedAt": "2026-12-10T15:37:48Z",
+    "url": "https://github.com/rose-pine/kicad",
+    "usesCustomOpenGraphImage": false
+  },
+  {
     "description": "Soho vibes for Telegram",
     "homepageUrl": "",
     "name": "telegram",
@@ -107,8 +124,8 @@
       "rose-pine",
       "theme"
     ],
-    "stargazerCount": 598,
-    "updatedAt": "2026-12-09T23:35:44Z",
+    "stargazerCount": 599,
+    "updatedAt": "2026-12-11T12:09:27Z",
     "url": "https://github.com/rose-pine/wallpapers",
     "usesCustomOpenGraphImage": true
   },
@@ -166,8 +183,8 @@
       "theme",
       "rose-pine"
     ],
-    "stargazerCount": 345,
-    "updatedAt": "2026-12-10T08:36:13Z",
+    "stargazerCount": 346,
+    "updatedAt": "2026-12-11T12:09:27Z",
     "url": "https://github.com/rose-pine/gtk",
     "usesCustomOpenGraphImage": true
   },
@@ -422,8 +439,8 @@
       "palette",
       "aesthetic"
     ],
-    "stargazerCount": 1642,
-    "updatedAt": "2026-12-09T13:02:39Z",
+    "stargazerCount": 1643,
+    "updatedAt": "2026-12-10T17:43:47Z",
     "url": "https://github.com/rose-pine/rose-pine-theme",
     "usesCustomOpenGraphImage": true
   },
@@ -486,8 +503,8 @@
       "discord",
       "hacktoberfest"
     ],
-    "stargazerCount": 126,
-    "updatedAt": "2026-12-09T23:35:44Z",
+    "stargazerCount": 127,
+    "updatedAt": "2026-12-11T12:09:27Z",
     "url": "https://github.com/rose-pine/discord",
     "usesCustomOpenGraphImage": true
   },
@@ -617,8 +634,8 @@
       "vim-theme",
       "editor"
     ],
-    "stargazerCount": 3114,
-    "updatedAt": "2026-12-08T18:23:35Z",
+    "stargazerCount": 3116,
+    "updatedAt": "2026-12-11T12:15:56Z",
     "url": "https://github.com/rose-pine/neovim",
     "usesCustomOpenGraphImage": true
   },
