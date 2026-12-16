@@ -10,6 +10,48 @@
     "usesCustomOpenGraphImage": true
   },
   {
+    "description": "Soho vibes for xfwm4",
+    "homepageUrl": "",
+    "name": "rose-pine-xfwm",
+    "repositoryTopics": [],
+    "stargazerCount": 0,
+    "updatedAt": "2026-12-15T22:52:49Z",
+    "url": "https://github.com/rose-pine/rose-pine-xfwm",
+    "usesCustomOpenGraphImage": true
+  },
+  {
+    "description": "Soho vibes for LXQt",
+    "homepageUrl": "",
+    "name": "rose-pine-lxqt",
+    "repositoryTopics": [
+      "lxqt",
+      "lxqt-theme",
+      "rose-pine",
+      "soho-vibes",
+      "theme"
+    ],
+    "stargazerCount": 0,
+    "updatedAt": "2026-12-15T22:54:01Z",
+    "url": "https://github.com/rose-pine/rose-pine-lxqt",
+    "usesCustomOpenGraphImage": true
+  },
+  {
+    "description": "Soho vibes for Jellyfin",
+    "homepageUrl": "",
+    "name": "rose-pine-jellyfin",
+    "repositoryTopics": [
+      "jellyfin",
+      "jellyfin-theme",
+      "rose-pine",
+      "soho-vibes",
+      "theme"
+    ],
+    "stargazerCount": 0,
+    "updatedAt": "2026-12-15T22:55:06Z",
+    "url": "https://github.com/rose-pine/rose-pine-jellyfin",
+    "usesCustomOpenGraphImage": true
+  },
+  {
     "description": "Soho vibes for KiCad",
     "homepageUrl": "",
     "name": "kicad",
@@ -258,8 +300,8 @@
       "userstyles",
       "stylus"
     ],
-    "stargazerCount": 51,
-    "updatedAt": "2026-12-04T17:18:17Z",
+    "stargazerCount": 52,
+    "updatedAt": "2026-12-15T19:11:12Z",
     "url": "https://github.com/rose-pine/userstyles",
     "usesCustomOpenGraphImage": true
   },
@@ -268,8 +310,8 @@
     "homepageUrl": "",
     "name": "delta",
     "repositoryTopics": [],
-    "stargazerCount": 1,
-    "updatedAt": "2026-11-16T16:20:21Z",
+    "stargazerCount": 0,
+    "updatedAt": "2026-12-16T00:52:55Z",
     "url": "https://github.com/rose-pine/delta",
     "usesCustomOpenGraphImage": true
   },
@@ -439,8 +481,8 @@
       "palette",
       "aesthetic"
     ],
-    "stargazerCount": 1643,
-    "updatedAt": "2026-12-14T12:06:55Z",
+    "stargazerCount": 1644,
+    "updatedAt": "2026-12-15T23:41:49Z",
     "url": "https://github.com/rose-pine/rose-pine-theme",
     "usesCustomOpenGraphImage": true
   },
@@ -635,7 +677,7 @@
       "editor"
     ],
     "stargazerCount": 3118,
-    "updatedAt": "2026-12-15T11:20:23Z",
+    "updatedAt": "2026-12-15T22:30:40Z",
     "url": "https://github.com/rose-pine/neovim",
     "usesCustomOpenGraphImage": true
   },
