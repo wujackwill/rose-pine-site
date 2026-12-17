@@ -12,17 +12,22 @@
   {
     "description": "Soho vibes for xfwm4",
     "homepageUrl": "",
-    "name": "rose-pine-xfwm",
-    "repositoryTopics": [],
+    "name": "xfwm",
+    "repositoryTopics": [
+      "rose-pine",
+      "soho-vibes",
+      "theme",
+      "xfwm4"
+    ],
     "stargazerCount": 0,
-    "updatedAt": "2026-12-15T22:52:49Z",
-    "url": "https://github.com/rose-pine/rose-pine-xfwm",
+    "updatedAt": "2026-12-16T16:00:17Z",
+    "url": "https://github.com/rose-pine/xfwm",
     "usesCustomOpenGraphImage": true
   },
   {
     "description": "Soho vibes for LXQt",
     "homepageUrl": "",
-    "name": "rose-pine-lxqt",
+    "name": "lxqt",
     "repositoryTopics": [
       "lxqt",
       "lxqt-theme",
@@ -31,14 +36,14 @@
       "theme"
     ],
     "stargazerCount": 0,
-    "updatedAt": "2026-12-15T22:54:01Z",
-    "url": "https://github.com/rose-pine/rose-pine-lxqt",
+    "updatedAt": "2026-12-16T16:01:18Z",
+    "url": "https://github.com/rose-pine/lxqt",
     "usesCustomOpenGraphImage": true
   },
   {
     "description": "Soho vibes for Jellyfin",
     "homepageUrl": "",
-    "name": "rose-pine-jellyfin",
+    "name": "jellyfin",
     "repositoryTopics": [
       "jellyfin",
       "jellyfin-theme",
@@ -47,8 +52,8 @@
       "theme"
     ],
     "stargazerCount": 0,
-    "updatedAt": "2026-12-15T22:55:06Z",
-    "url": "https://github.com/rose-pine/rose-pine-jellyfin",
+    "updatedAt": "2026-12-16T16:00:40Z",
+    "url": "https://github.com/rose-pine/jellyfin",
     "usesCustomOpenGraphImage": true
   },
   {
@@ -465,8 +470,8 @@
       "visual-studio-code",
       "editor"
     ],
-    "stargazerCount": 605,
-    "updatedAt": "2026-12-10T03:12:53Z",
+    "stargazerCount": 606,
+    "updatedAt": "2026-12-16T19:31:23Z",
     "url": "https://github.com/rose-pine/vscode",
     "usesCustomOpenGraphImage": true
   },
@@ -676,8 +681,8 @@
       "vim-theme",
       "editor"
     ],
-    "stargazerCount": 3118,
-    "updatedAt": "2026-12-15T22:30:40Z",
+    "stargazerCount": 3120,
+    "updatedAt": "2026-12-17T03:17:41Z",
     "url": "https://github.com/rose-pine/neovim",
     "usesCustomOpenGraphImage": true
   },
