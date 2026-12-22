@@ -340,8 +340,8 @@
     "homepageUrl": "",
     "name": "zed",
     "repositoryTopics": [],
-    "stargazerCount": 70,
-    "updatedAt": "2026-11-28T23:56:00Z",
+    "stargazerCount": 71,
+    "updatedAt": "2026-12-21T14:09:33Z",
     "url": "https://github.com/rose-pine/zed",
     "usesCustomOpenGraphImage": true
   },
@@ -681,8 +681,8 @@
       "vim-theme",
       "editor"
     ],
-    "stargazerCount": 3119,
-    "updatedAt": "2026-12-19T09:46:46Z",
+    "stargazerCount": 3121,
+    "updatedAt": "2026-12-21T14:34:56Z",
     "url": "https://github.com/rose-pine/neovim",
     "usesCustomOpenGraphImage": true
   },
