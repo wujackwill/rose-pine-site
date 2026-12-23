@@ -10,6 +10,22 @@
     "usesCustomOpenGraphImage": true
   },
   {
+    "description": "Soho vibes for leaf",
+    "homepageUrl": "",
+    "name": "leaf",
+    "repositoryTopics": [
+      "leaf",
+      "markdown",
+      "rose-pine",
+      "soho-vibes",
+      "theme"
+    ],
+    "stargazerCount": 0,
+    "updatedAt": "2026-12-22T23:54:37Z",
+    "url": "https://github.com/rose-pine/leaf",
+    "usesCustomOpenGraphImage": false
+  },
+  {
     "description": "Soho vibes for xfwm4",
     "homepageUrl": "",
     "name": "xfwm",
@@ -171,8 +187,8 @@
       "rose-pine",
       "theme"
     ],
-    "stargazerCount": 605,
-    "updatedAt": "2026-12-21T03:03:57Z",
+    "stargazerCount": 606,
+    "updatedAt": "2026-12-22T17:10:16Z",
     "url": "https://github.com/rose-pine/wallpapers",
     "usesCustomOpenGraphImage": true
   },
@@ -277,22 +293,6 @@
     "stargazerCount": 2,
     "updatedAt": "2026-12-08T08:06:46Z",
     "url": "https://github.com/rose-pine/rex",
-    "usesCustomOpenGraphImage": false
-  },
-  {
-    "description": "Soho vibes for leaf",
-    "homepageUrl": "",
-    "name": "leaf",
-    "repositoryTopics": [
-      "leaf",
-      "markdown",
-      "rose-pine",
-      "soho-vibes",
-      "theme"
-    ],
-    "stargazerCount": 0,
-    "updatedAt": "2026-10-21T14:20:07Z",
-    "url": "https://github.com/rose-pine/leaf",
     "usesCustomOpenGraphImage": false
   },
   {
@@ -681,8 +681,8 @@
       "vim-theme",
       "editor"
     ],
-    "stargazerCount": 3121,
-    "updatedAt": "2026-12-21T14:34:56Z",
+    "stargazerCount": 3122,
+    "updatedAt": "2026-12-22T14:34:50Z",
     "url": "https://github.com/rose-pine/neovim",
     "usesCustomOpenGraphImage": true
   },
