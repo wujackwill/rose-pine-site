@@ -12,7 +12,7 @@
   {
     "description": "Soho vibes for Forgejo",
     "homepageUrl": "",
-    "name": "rose-pine-forgejo",
+    "name": "forgejo",
     "repositoryTopics": [
       "css",
       "forgejo",
@@ -22,8 +22,8 @@
       "theme"
     ],
     "stargazerCount": 0,
-    "updatedAt": "2026-12-29T21:44:26Z",
-    "url": "https://github.com/rose-pine/rose-pine-forgejo",
+    "updatedAt": "2026-12-31T06:22:43Z",
+    "url": "https://github.com/rose-pine/forgejo",
     "usesCustomOpenGraphImage": false
   },
   {
@@ -204,8 +204,8 @@
       "rose-pine",
       "theme"
     ],
-    "stargazerCount": 609,
-    "updatedAt": "2026-12-27T14:19:04Z",
+    "stargazerCount": 610,
+    "updatedAt": "2026-12-31T09:32:15Z",
     "url": "https://github.com/rose-pine/wallpapers",
     "usesCustomOpenGraphImage": true
   },
@@ -503,8 +503,8 @@
       "palette",
       "aesthetic"
     ],
-    "stargazerCount": 1644,
-    "updatedAt": "2026-12-30T05:22:49Z",
+    "stargazerCount": 1645,
+    "updatedAt": "2026-12-31T09:29:25Z",
     "url": "https://github.com/rose-pine/rose-pine-theme",
     "usesCustomOpenGraphImage": true
   },
@@ -603,8 +603,8 @@
     "homepageUrl": "",
     "name": "cursors",
     "repositoryTopics": [],
-    "stargazerCount": 191,
-    "updatedAt": "2026-12-28T16:30:40Z",
+    "stargazerCount": 192,
+    "updatedAt": "2026-12-31T08:53:15Z",
     "url": "https://github.com/rose-pine/cursors",
     "usesCustomOpenGraphImage": true
   },
@@ -620,8 +620,8 @@
       "terminal",
       "terminal-emulator"
     ],
-    "stargazerCount": 121,
-    "updatedAt": "2026-11-17T16:58:34Z",
+    "stargazerCount": 122,
+    "updatedAt": "2026-12-31T09:56:07Z",
     "url": "https://github.com/rose-pine/windows-terminal",
     "usesCustomOpenGraphImage": true
   },
@@ -665,8 +665,8 @@
       "vim",
       "editor"
     ],
-    "stargazerCount": 54,
-    "updatedAt": "2026-12-25T08:04:31Z",
+    "stargazerCount": 55,
+    "updatedAt": "2026-12-31T09:58:05Z",
     "url": "https://github.com/rose-pine/vim",
     "usesCustomOpenGraphImage": true
   },
@@ -698,8 +698,8 @@
       "vim-theme",
       "editor"
     ],
-    "stargazerCount": 3122,
-    "updatedAt": "2026-12-30T08:23:15Z",
+    "stargazerCount": 3124,
+    "updatedAt": "2026-12-31T16:24:47Z",
     "url": "https://github.com/rose-pine/neovim",
     "usesCustomOpenGraphImage": true
   },
@@ -1301,8 +1301,8 @@
       "steam",
       "steam-os"
     ],
-    "stargazerCount": 3,
-    "updatedAt": "2026-03-21T00:57:38Z",
+    "stargazerCount": 4,
+    "updatedAt": "2026-12-31T09:31:56Z",
     "url": "https://github.com/rose-pine/steam-os",
     "usesCustomOpenGraphImage": true
   },
